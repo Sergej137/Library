@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="b78c390e92ea43d4aff75ffe0901b698" Name="Diagram1">
+        <EntityTypeShape EntityType="LibraryModel.BookCopies" Width="1.5" PointX="3" PointY="4.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="LibraryModel.BookCopiesStatuses" Width="1.5" PointX="0.75" PointY="4.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="LibraryModel.Books" Width="1.5" PointX="0.75" PointY="1.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="LibraryModel.Issues" Width="1.5" PointX="5.25" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="LibraryModel.Locations" Width="1.5" PointX="0.75" PointY="7.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="LibraryModel.Readers" Width="1.5" PointX="3" PointY="8.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="LibraryModel.Reservations" Width="1.5" PointX="8.25" PointY="4.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="LibraryModel.ReservationStatuses" Width="1.5" PointX="6" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="LibraryModel.Roles" Width="1.5" PointX="0.75" PointY="12.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="LibraryModel.sysdiagrams" Width="1.5" PointX="5.75" PointY="7.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="LibraryModel.Users" Width="1.5" PointX="3" PointY="12.5" IsExpanded="true" />
+        <AssociationConnector Association="LibraryModel.FK_BookCopies_BookCopiesStatuses" ManuallyRouted="false" />
+        <AssociationConnector Association="LibraryModel.FK_BookCopies_Books" ManuallyRouted="false" />
+        <AssociationConnector Association="LibraryModel.FK_BookCopies_Locations" ManuallyRouted="false" />
+        <AssociationConnector Association="LibraryModel.FK_Issues_BookCopies" ManuallyRouted="false" />
+        <AssociationConnector Association="LibraryModel.FK_Reservations_BookCopies" ManuallyRouted="false" />
+        <AssociationConnector Association="LibraryModel.FK_Issues_Readers" ManuallyRouted="false" />
+        <AssociationConnector Association="LibraryModel.FK_Issues_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="LibraryModel.FK_Reservations_Readers" ManuallyRouted="false" />
+        <AssociationConnector Association="LibraryModel.FK_Reservations_ReservationStatuses" ManuallyRouted="false" />
+        <AssociationConnector Association="LibraryModel.FK_Users_Roles" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
